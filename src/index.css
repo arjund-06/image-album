@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "./styles/scrapbook.css";
+
+/* Base Resets and Typography */
+:root {
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-cursive: 'Caveat', cursive;
+  --font-script: 'Homemade Apple', cursive;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #12100e;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(55, 45, 35, 0.45) 0%, transparent 70%),
+    radial-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px;
+  color: #f3efe9;
+  min-height: 100vh;
+}
+
+/* Custom scrollbars for the application */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
